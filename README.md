@@ -1,5 +1,5 @@
 # Li-Ion Battery Voltage Level Indicator (BC547)
-
+ 
 An ultra-low-cost (~₹10), discrete analog 3.7V Lithium-Ion battery voltage level indicator built using a single BC547 NPN transistor, a 1N4007 diode, resistors, and dual status LEDs—no microcontroller, ADC, or programming required.
 
 ---
