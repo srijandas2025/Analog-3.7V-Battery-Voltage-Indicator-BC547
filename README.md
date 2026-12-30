@@ -11,7 +11,11 @@ An ultra-low-cost (~₹10), discrete analog 3.7V Lithium-Ion battery voltage lev
 * **Compact Perfboard Build:** Small footprint, easy to integrate into DIY 3.7V battery packs or portable projects.
 * **Clear Visual Indication:** Dual 3mm LEDs (Green & Red) show full, mid, and low voltage states at a glance.
 
----
+--- 
+## Youtube Making Video Tutorial link: 
+"https://youtube.com/shorts/PfnZ4g8Mmi4?si=56VSyHlfM9KRAzMO"
+
+
 
 ## Circuit Diagram
 
